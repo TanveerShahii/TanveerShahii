@@ -2,7 +2,7 @@
 
 **Industrial Engineer · Data Analyst** — turning manufacturing data into decisions.
 
-I'm an Engineering Process Tech III at Tesla (Gigafactory Texas), where I sustain 97%+ yield across battery and thermal-system production stations. Previously: Quality Engineer at Caterpillar, Material Automation & Industrial Engineer at GM, and Mechanical Engineer at the Airport Authority of India.
+I'm an Engineering Process Tech III at Tesla (Gigafactory Texas). Previously: Quality Engineer at Caterpillar, Material Automation & Industrial Engineer at GM, and Mechanical Engineer at the Airport Authority of India.
 
 ## What I do
 
