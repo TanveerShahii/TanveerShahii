@@ -1,24 +1,23 @@
-# Hi, I'm Tanveer Shahi 👋
+# Tanveer Shahi
 
-**Industrial Engineer · Data Analyst** — turning manufacturing data into decisions.
+**Process engineering · Data analytics · Statistical modeling**
 
-I'm an Engineering Process Tech III at Tesla (Gigafactory Texas). Previously: Quality Engineer at Caterpillar, Material Automation & Industrial Engineer at GM, and Mechanical Engineer at the Airport Authority of India.
+I work on manufacturing processes in Austin. Outside the factory, I use Python and SQL to ask the same questions of football, ship traffic, and other messy data: what changed, and what does the evidence actually support?
 
-## What I do
+## Selected work
 
-- **Process engineering & continuous improvement** — Lean, Six Sigma, DMAIC, FMEA, SPC, time studies
-- **Data & BI** — Python (pandas, NumPy, Matplotlib), SQL, Power BI (DAX, Power Query), statistical analysis
-- **Automation** — AMRs, MES, ROS2, FAA Part 107 drone operations
+**[European Nights](https://github.com/TanveerShahii/uefa-champions-league-analysis-matchday4/tree/main/research)** · Football modeling  
+Backtested three models on 90 Champions League matches. Adding shot history improved winner picks but made some misses more costly in log loss. Includes a Jupyter walkthrough, paired hypothesis tests, and checks for future-data leakage.
 
-## Education
+**[Battery Yield Analysis](https://github.com/TanveerShahii/battery-yield-analysis)** · Manufacturing analytics  
+A simulated DMAIC investigation that isolates a yield drop by station and shift. Python and SQL, with no employer data.
 
-- **M.S., Industrial & Systems Engineering (Data Analytics)** — Wichita State University, GPA 3.5
-- **B.E., Mechanical Engineering** — BIT Durg
+**[Ocean Live](https://github.com/TanveerShahii/ocean-live)** · Live data visualization  
+Two underwater microphones, live Baltic ship traffic, and recent whale sightings. [Open the demo](https://ocean-live-listening.sociablebuttercup7.chatgpt.site/).
 
-## Featured project
+**[Texas After Dark](https://github.com/TanveerShahii/texas-after-dark)** · Geospatial analytics  
+Ranks stargazing windows from live forecasts and uses Python and SQL to test how rankings change under stricter weather cutoffs. [Open the demo](https://austin-sky-window.sociablebuttercup7.chatgpt.site/).
 
-- [Battery Yield Analysis](https://github.com/TanveerShahii/battery-yield-analysis) — 90-day simulated DMAIC study of battery-cell production: overall yield 98.23% vs a 97% target, with a Slitting night-shift incident traced to tab misalignment. Python, SQL, 7 charts.
+![European Nights preview: walk-forward model log loss and winner statistics](https://raw.githubusercontent.com/TanveerShahii/uefa-champions-league-analysis-matchday4/main/research/outputs/model_and_match_stats.svg)
 
-## 📫 Reach me
-
-- Email: txshahi@shockers.wichita.edu
+Python · SQL · Power BI | M.S. Industrial Engineering, Wichita State University
