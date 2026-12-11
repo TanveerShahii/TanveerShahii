@@ -1,5 +1,7 @@
 # Tanveer Shahi
 
+![Signal Room: Tanveer Shahi, process engineering and data analytics](assets/signal-room.svg)
+
 **Process engineering · Data analytics · Statistical modeling**
 
 I work on manufacturing processes in Austin. Outside the factory, I use Python and SQL to ask the same questions of football, ship traffic, and other messy data: what changed, and what does the evidence actually support?
