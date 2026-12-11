@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 294" width="760" height="294" role="img" aria-labelledby="title desc">
+<title id="title">Signal Room: Tanveer Shahi</title>
+<desc id="desc">A navy and amber control-room panel for manufacturing, football, and ocean data. The waveforms are illustration, not live data.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#14243e"/><stop offset="1" stop-color="#080f1d"/></linearGradient>
+  <linearGradient id="signal" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#ffc872"/><stop offset="1" stop-color="#57d6e9"/></linearGradient>
+  <linearGradient id="sweep"><stop stop-color="#ffc872" stop-opacity="0"/><stop offset=".82" stop-color="#ffc872" stop-opacity=".06"/><stop offset="1" stop-color="#ffc872" stop-opacity=".22"/></linearGradient>
+  <pattern id="dot" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#aad8d9" opacity=".18"/></pattern>
+  <clipPath id="display"><rect x="20" y="20" width="720" height="254" rx="14"/></clipPath>
+</defs>
+<style>
+ .sweep{animation:sweep 9s linear infinite;transform:translateX(-160px)}
+ @keyframes sweep{0%{transform:translateX(-160px)}100%{transform:translateX(900px)}}
+ @media(prefers-reduced-motion:reduce){.sweep{animation:none;display:none}}
+</style>
+<rect x="1" y="1" width="758" height="292" rx="21" fill="#070d15" stroke="#39565e" stroke-width="2"/>
+<rect x="20" y="20" width="720" height="254" rx="14" fill="url(#bg)" stroke="#295460"/>
+<g clip-path="url(#display)">
+  <rect x="23" y="22" width="716" height="251" fill="url(#dot)"/>
+  <path d="M38 65H722M38 216H722" stroke="#42727a" stroke-opacity=".7"/>
+  <path d="M554 20v196M593 20v196M632 20v196M671 20v196M710 20v196" stroke="#7ec8cd" stroke-opacity=".12"/>
+  <path d="M542 160h198M542 134h198M542 108h198M542 186h198" stroke="#7ec8cd" stroke-opacity=".15"/>
+  <path d="M542 161h21l11-13 12 23 12-11h12l13-25 15 43 14-21h11l14-6 13 9h42" fill="none" stroke="#ffc872" stroke-width="8" opacity=".08"/>
+  <path d="M542 161h21l11-13 12 23 12-11h12l13-25 15 43 14-21h11l14-6 13 9h42" fill="none" stroke="url(#signal)" stroke-width="1.8"/>
+  <circle cx="623" cy="135" r="3.6" fill="#fff0cc"/>
+  <circle cx="623" cy="135" r="8" fill="none" stroke="#ffca72" stroke-opacity=".48"/>
+  <rect class="sweep" x="24" y="22" width="126" height="251" fill="url(#sweep)"/>
+</g>
+<g font-family="monospace">
+  <text x="43" y="51" fill="#ffc872" font-size="18" font-weight="bold" letter-spacing="3">SIGNAL ROOM / 01</text>
+  <circle cx="689" cy="45" r="3" fill="#ffc872"/><circle cx="703" cy="45" r="3" fill="#618a91"/><circle cx="717" cy="45" r="3" fill="#395a64"/>
+  <text x="40" y="143" fill="#effff8" font-size="56" font-weight="bold" letter-spacing="-2">TANVEER SHAHI</text>
+  <text x="43" y="184" fill="#b7d5d9" font-size="23">Process engineering / Data analytics</text>
+  <text x="43" y="250" fill="#ffc872" font-size="17">01 FACTORY</text>
+  <text x="270" y="250" fill="#b9dce0" font-size="17">02 FOOTBALL</text>
+  <text x="520" y="250" fill="#80dfef" font-size="17">03 OCEAN</text>
+</g>
+</svg>
